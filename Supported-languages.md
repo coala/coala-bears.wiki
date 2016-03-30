@@ -1,0 +1,34 @@
+This page has the purpose of having all supported languages by coala-bears.
+
+ - C++
+ - C#
+ - CMake
+ - CoffeeScript
+ - CSS
+ - Dart
+ - Go
+ - Haskell
+ - HTML
+ - Java
+ - JavaScript
+ - Julia
+ - Latex
+ - Lua
+ - Markdown
+ - Matlab/Octave
+ - Natural Language (English)
+ - Perl
+ - PHP
+ - Python 2
+ - Python 3
+ - R
+ - RST
+ - Ruby
+ - Scala
+ - SCSS
+ - sh & bash scripts
+ - SQL
+ - TypeScript
+ - Vimscript
+ - XML
+ - YAML
