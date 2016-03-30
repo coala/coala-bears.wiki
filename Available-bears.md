@@ -83,8 +83,9 @@ Bears in development:
 
 - [ ] [gitlint](https://github.com/coala-analyzer/coala-bears/issues/295)
 - [ ] [travis-yaml lint](https://github.com/coala-analyzer/coala-bears/issues/294)
+- [ ] [Clojure](https://github.com/coala-analyzer/coala-bears/issues/151)
+- [ ] [Haml](https://github.com/coala-analyzer/coala-bears/issues/289)
 - [ ] [HLSL](https://github.com/coala-analyzer/coala-bears/issues/292)
 - [ ] [GLSL](https://github.com/coala-analyzer/coala-bears/issues/291)
 - [ ] [Jade](https://github.com/coala-analyzer/coala-bears/issues/290)
-- [ ] [Haml](https://github.com/coala-analyzer/coala-bears/issues/289)
 - [ ] [PostCSS](https://github.com/coala-analyzer/coala-bears/issues/282)
