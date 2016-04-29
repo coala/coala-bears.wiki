@@ -24,6 +24,7 @@ Here is a list of all bears coala has right now:
  - [x] ClangASTPrintBear
  - [x] ClangBear
  - [x] ClangCloneDetectionBear
+ - [x] ClangComplexityBear
  - [x] ClangFunctionDifferenceBear
  - [x] CoffeeLintBear
  - [x] CPDBear
