@@ -22,7 +22,7 @@ This page has the purpose of having all supported languages by coala-bears.
  - Python 2
  - Python 3
  - R
- - RST
+ - reStructured Text
  - Ruby
  - Scala
  - SCSS
