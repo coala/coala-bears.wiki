@@ -6,11 +6,13 @@ This page has the purpose of having all supported languages by coala-bears.
  - CoffeeScript
  - CSS
  - Dart
+ - Fortran
  - Go
  - Haskell
  - HTML
  - Java
  - JavaScript
+ - JSP
  - Julia
  - Latex
  - Lua
