@@ -74,6 +74,7 @@ Here is a list of all bears coala has right now:
  - [x] ShellCheckBear
  - [x] SpaceConsistencyBear
  - [x] TSLintBear
+ - [x] VHDLLintBear
  - [x] VintBear
  - [x] XMLBear
  - [x] YAMLLintBear
