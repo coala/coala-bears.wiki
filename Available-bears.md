@@ -41,6 +41,7 @@ Here is a list of all bears coala has right now:
  - [x] HaskellLintBear
  - [x] InferBear
  - [x] InvalidLinkBear
+ - [x] JavaPMDBear
  - [x] JSComplexityBear
  - [x] JSHintBear
  - [x] JSONFormatBear
