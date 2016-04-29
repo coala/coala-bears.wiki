@@ -29,6 +29,7 @@ This page has the purpose of having all supported languages by coala-bears.
  - sh & bash scripts
  - SQL
  - TypeScript
+ - VHDL
  - Vimscript
  - XML
  - YAML
