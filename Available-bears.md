@@ -25,6 +25,7 @@ Here is a list of all bears coala has right now:
  - [x] ClangCloneDetectionBear
  - [x] ClangFunctionDifferenceBear
  - [x] CoffeeLintBear
+ - [x] CPDBear
  - [x] DartLintBear
  - [x] DockerfileLintBear
  - [x] ESLintBear
