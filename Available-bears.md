@@ -35,6 +35,7 @@ Here is a list of all bears coala has right now:
  - [x] GoImportsBear
  - [x] GoLintBear
  - [x] GoReturnsBear
+ - [x] GoTypeBear
  - [x] GoVetBear
  - [x] GofmtBear
  - [x] HTMLLintBear
