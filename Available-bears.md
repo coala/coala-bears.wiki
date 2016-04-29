@@ -17,6 +17,7 @@ Here is a list of all bears coala has right now:
  - [x] CMakeLintBear
  - [x] CPPCleanBear
  - [x] CPPLintBear
+ - [x] CSSAutoPrefixBear
  - [x] CSSLintBear
  - [x] CSharpLintBear
  - [x] CheckstyleBear
