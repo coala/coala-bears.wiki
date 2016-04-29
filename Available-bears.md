@@ -66,6 +66,7 @@ Here is a list of all bears coala has right now:
  - [x] PyUnusedCodeBear
  - [x] RLintBear
  - [x] RadonBear
+ - [x] reSTLintBear
  - [x] RuboCopBear
  - [x] RubySyntaxBear
  - [x] SCSSLintBear
