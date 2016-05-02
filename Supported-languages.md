@@ -1,4 +1,6 @@
-This page has the purpose of having all supported languages by coala-bears.
+This page lists languages coala has algorithms for specifically. coala supports all languages with some generic algorithms that work for everything.
+
+This list only covers officially supported analysis.
 
  - C++
  - C#
