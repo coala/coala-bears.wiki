@@ -1,1 +1,0 @@
-Temporary page, will be removed after https://github.com/coala-analyzer/coala-bears/issues/378 is closed.
