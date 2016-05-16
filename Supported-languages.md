@@ -32,6 +32,7 @@ This list only covers officially supported analysis.
  - SCSS
  - sh & bash scripts
  - SQL
+ - Swift
  - TypeScript
  - VHDL
  - Vimscript
