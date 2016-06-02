@@ -2,6 +2,7 @@ This page lists languages coala has algorithms for specifically. coala supports 
 
 This list only covers officially supported analysis.
 
+ - C
  - C++
  - C#
  - CMake
